@@ -1,0 +1,106 @@
+# Resolved recipes, versions, and source provenance.
+# Managed by Harness Composer. Do not edit manually.
+# Update only through Harness Composer CLI commands or workflows.
+$schema: "autonex://sdlc/harness-composer/schemas/recipe-state.v1.schema.json"
+generated:
+  at: "2026-12-07T13:51:54Z"
+  plugin_version: "0.62.1"
+  plugin_git_commit: "173edf477ae41af3756d465c6399ddc8d3e51dc6"
+repo:
+  name: AutoScout24/lm-hiring-ai-node-js-php-listing
+  origin_url: "https://github.com/AutoScout24/lm-hiring-ai-node-js-php-listing.git"
+  main_branch: main
+root:
+  recipes:
+    matched:
+      - id: audit.docs-health
+        version: 20
+        source: central
+      - id: audit.harness-health
+        version: 4
+        source: central
+      - id: audit.repo-health
+        version: 3
+        source: central
+      - id: audit.scheduled-housekeeping
+        version: 23
+        source: central
+      - id: audit.security-baseline
+        version: 4
+        source: central
+      - id: audit.test-coverage
+        version: 5
+        source: central
+      - id: base.code-review
+        version: 2
+        source: central
+      - id: base.docs
+        version: 54
+        source: central
+      - id: base.harness
+        version: 36
+        source: central
+      - id: workflow.scheduled-housekeeping
+        version: 26
+        source: central
+projects:
+  - path: "."
+    recipes:
+      matched:
+        - id: audit.security-baseline.project
+          version: 2
+          source: central
+        - id: audit.test-coverage.project
+          version: 5
+          source: central
+  - path: be
+    recipes:
+      matched:
+        - id: audit.security-baseline.project
+          version: 2
+          source: central
+        - id: audit.test-coverage.project
+          version: 5
+          source: central
+        - id: project.backend
+          version: 3
+          source: central
+        - id: project.frontend
+          version: 2
+          source: central
+        - id: project.node-package
+          version: 1
+          source: central
+        - id: project.node-package.frontend
+          version: 1
+          source: central
+        - id: project.php-composer
+          version: 1
+          source: central
+        - id: project.php-composer.backend
+          version: 1
+          source: central
+        - id: project.php-composer.laravel
+          version: 1
+          source: central
+  - path: fe
+    recipes:
+      matched:
+        - id: audit.security-baseline.project
+          version: 2
+          source: central
+        - id: audit.test-coverage.project
+          version: 5
+          source: central
+        - id: project.frontend
+          version: 2
+          source: central
+        - id: project.node-package
+          version: 1
+          source: central
+        - id: project.node-package.frontend
+          version: 1
+          source: central
+        - id: project.node-package.lcov
+          version: 1
+          source: central
