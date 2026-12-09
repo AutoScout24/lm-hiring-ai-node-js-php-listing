@@ -1,0 +1,48 @@
+# Repository settings, projects, and recipe selection.
+# Managed by Harness Composer. Do not edit manually.
+# Update only through Harness Composer CLI commands or workflows.
+$schema: "autonex://sdlc/harness-composer/schemas/config.v1.schema.json"
+repo:
+  name: AutoScout24/lm-hiring-ai-node-js-php-listing
+  origin_url: "https://github.com/AutoScout24/lm-hiring-ai-node-js-php-listing.git"
+  main_branch: main
+root:
+  recipes:
+    matched:
+      - audit.docs-health
+      - audit.harness-health
+      - audit.repo-health
+      - audit.scheduled-housekeeping
+      - audit.security-baseline
+      - audit.test-coverage
+      - base.code-review
+      - base.docs
+      - base.harness
+      - workflow.scheduled-housekeeping
+projects:
+  - path: "."
+    recipes:
+      matched:
+        - audit.security-baseline.project
+        - audit.test-coverage.project
+  - path: be
+    recipes:
+      matched:
+        - audit.security-baseline.project
+        - audit.test-coverage.project
+        - project.backend
+        - project.frontend
+        - project.node-package
+        - project.node-package.frontend
+        - project.php-composer
+        - project.php-composer.backend
+        - project.php-composer.laravel
+  - path: fe
+    recipes:
+      matched:
+        - audit.security-baseline.project
+        - audit.test-coverage.project
+        - project.frontend
+        - project.node-package
+        - project.node-package.frontend
+        - project.node-package.lcov
